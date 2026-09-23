@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9e437e1f4e742f9aaf3e32d0",
+  "owner": "rtedbtqmng",
+  "repo": "page-41703338f4ca3c01a182ffd5",
+  "title": "方舟加速器",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "41703338f4ca3c01a182ffd5",
+      "a": "方舟加速器",
+      "b": "稳定全球clash加速器",
+      "entity": "方舟加速器",
+      "brand": "方舟加速器",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "daccab41202e3018fff756d2551339ffe3e39b3ca78871541b888aba02bb587d",
+      "content": {
+        "primary_entity": "方舟加速器",
+        "keyword1": "方舟加速器",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，方舟加速器提供从基础版到团队版的多档订阅，按流量与设备数量灵活匹配，适用于个人手机、平板、电脑以及小型团队的连接场景。",
+          "AI_HERO_SUBTITLE": "方舟加速器多设备订阅选择",
+          "AI_HERO_INTRO": "方舟加速器围绕设备数量与流量需求提供三档订阅，基础版适合个人轻量使用，旗舰版增加专线优化，团队版面向多设备协作。按年付可降低月均支出，订阅后依客户端文档导入即可。",
+          "AI_VISUAL_TITLE": "方舟加速器订阅对比",
+          "AI_HIGHLIGHT_1": "基础版每月100GB流量",
+          "AI_HIGHLIGHT_2": "旗舰版IPLC专线游戏优化",
+          "AI_HIGHLIGHT_3": "团队版支持20台设备在线",
+          "AI_FEATURES_INTRO": "套餐围绕流量、设备数量与线路类型划分，选择时从日常使用设备数和月流量入手。",
+          "AI_FEATURES_TITLE": "套餐与设备搭配",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_1": "基础版3台、旗舰版5台、团队版20台，覆盖手机、平板与电脑组合。",
+          "AI_FEATURE_TITLE_2": "按流量周期规划",
+          "AI_FEATURE_TEXT_2": "100GB、300GB与1000GB月流量对应轻量、影音与团队使用。",
+          "AI_FEATURE_TITLE_3": "按线路需求升级",
+          "AI_FEATURE_TEXT_3": "旗舰版提供IPLC专线优化，团队版可配置企业定制路由。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，并参考订阅导入说明完成配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐按流量与设备数递增，按年付均比月付更节省。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "从确认设备到导入订阅，三步完成基础配置。",
+          "AI_STEP_TITLE_1": "确认设备与套餐",
+          "AI_STEP_TEXT_1": "统计常用设备数量与月流量，在基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "对照所选客户端的系统版本要求，确认设备可安装对应客户端。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_STEP_TEXT_3": "按所选客户端文档导入订阅地址，完成后检查节点列表是否正常显示。",
+          "AI_CLOSING_TITLE": "按需选择套餐",
+          "AI_CLOSING_TEXT": "从设备数量和月流量出发，选好套餐后按客户端文档完成订阅导入。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备同时在线，适合手机与笔记本少量使用；流量需求较大时再考虑升级旗舰版。",
+          "AI_FAQ_ANSWER_2": "旗舰版每月 300GB 流量，支持 5 台设备同时在线，拥有全节点原生流媒体解锁和 IPLC 专线游戏加速优化，月付 ¥35，年付 ¥350。",
+          "AI_FAQ_ANSWER_3": "可以。团队版每月 1000GB 流量，支持 20 台设备同时在线，提供 VIP 专属高带宽节点与企业定制路由，年付 ¥850，适合多人协作。",
+          "AI_FAQ_ANSWER_4": "选择与设备系统匹配的客户端，在客户端内添加订阅信息并更新节点列表，完成后可切换线路使用。",
+          "AI_FAQ_ANSWER_5": "月付适合短期尝试，年付通常更划算：基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，均可按需选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "方舟加速器基础版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版相比基础版多了哪些权益？",
+          "AI_FAQ_QUESTION_3": "团队版可以多台设备一起使用吗？",
+          "AI_FAQ_QUESTION_4": "如何为设备配置方舟加速器订阅？",
+          "AI_FAQ_QUESTION_5": "月付和年付应该怎么选？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "grwrx.cn",
+    "host": "grwrx.cn"
+  },
+  "file_hashes": {
+    "index.html": "69bf09374d7609d09e77bd7b7d1515142fc67865fcdb7abc9ac9eb4f80d58106",
+    "sitemap.xml": "344c949e0bd2a9589d6d2aced23c265043ea6f2d7c1104c2e3f5cf20625f78d9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4e132ce956d1e5c5c82537c103a2366a17896db052697b6f80f869f930195340",
+    "robots.txt": "cabd5938122f8b1f8c8d36fa4cfa9916a957b220560dfda59486c5f463f96213",
+    "6e8f0755e5c4aed4b663247699ca122a.txt": "19a7069419ab81b2bc167b8b6adf7cc37595e19e9f44ceaf1ee8918854cd6283"
+  },
+  "revision": "da5d3aa17adae003a192aa6d709db7ec4f4925ee7544c09992c3047f5020d1d8"
+}
